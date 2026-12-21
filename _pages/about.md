@@ -249,10 +249,10 @@ My prior work includes efforts to improve AI access in developing regions and am
 <img class="research-diagram research-diagram-bridging" src="{{ '/assets/img/research/bridging.png' | relative_url }}" alt="Placeholder diagram of an LLM bias evaluation">
 
 <div class="research-copy" markdown="1">
-## Bridging or Widening the Gap? An Empirical Study on LLM Bias Against Autistic Communication Styles
+## “I Do Say Things Much More Literally”: An Empirical Study of How LLMs Evaluate Autistic Communication Styles
 
 **Rukhshan Haroon**, Haisum Haroon, Wren Kritzer, Jaylin Herskovitz, Fahad Dogar  
-Under submission in 2026.
+The ACM CHI Conference on Human Factors in Computing Systems (CHI 2027). Pittsburgh, Pennsylvania, USA. To appear.
 
 </div>
 </div>
