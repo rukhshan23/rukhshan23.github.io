@@ -40,6 +40,7 @@ nav_order: 3
 .research-copy h2,
 .research-copy h3,
 .research-copy h4 {
+  color: var(--global-theme-color);
   margin-top: 0;
   margin-bottom: 0.5rem;
   max-width: 100%;
