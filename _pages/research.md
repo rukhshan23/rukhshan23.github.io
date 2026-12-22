@@ -108,7 +108,7 @@ nav_order: 3
 <img class="research-diagram research-diagram-bridging" src="{{ '/assets/img/research/bridging.png' | relative_url }}" alt="Placeholder diagram of an LLM bias evaluation">
 
 <div class="research-copy" markdown="1">
-## “I Do Say Things Much More Literally”: An Empirical Study of How LLMs Evaluate Autistic Communication Styles
+## [“I Do Say Things Much More Literally”: An Empirical Study of How LLMs Evaluate Autistic Communication Styles]({{ "/chi27.pdf" | relative_url }})
 
 **Rukhshan Haroon**, Haisum Haroon, Wren Kritzer, Jaylin Herskovitz, Fahad Dogar  
 The ACM CHI Conference on Human Factors in Computing Systems (CHI 2027). Pittsburgh, Pennsylvania, USA. To appear.
