@@ -113,6 +113,18 @@ nav_order: 3
 **Rukhshan Haroon**, Haisum Haroon, Wren Kritzer, Jaylin Herskovitz, Fahad Dogar  
 The ACM CHI Conference on Human Factors in Computing Systems (CHI 2027). Pittsburgh, Pennsylvania, USA. To appear.
 
+<div class="research-links"><a href="{{ '/chi27.pdf' | relative_url }}">PDF</a><button type="button" class="research-cite">Cite</button><template class="citation">
+@inproceedings{haroon2027literally,
+    author    = {Haroon, Rukhshan and Haroon, Haisum and Kritzer, Wren and Herskovitz, Jaylin and Dogar, Fahad},
+    title     = {``I Do Say Things Much More Literally'': An Empirical Study of How {LLMs} Evaluate Autistic Communication Styles},
+    booktitle = {Proceedings of the 2027 CHI Conference on Human Factors in Computing Systems},
+    address   = {Pittsburgh, PA, USA},
+    year      = {2027},
+    note      = {To appear. Author preprint},
+    url       = {https://rukhshan23.github.io/chi27.pdf}
+}
+</template></div>
+
 </div>
 </div>
 
